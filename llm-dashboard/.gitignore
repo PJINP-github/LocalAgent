@@ -1,0 +1,13 @@
+.venv/
+llama.cpp/
+rust-server/target/
+models/*.gguf
+models/*.asmbin
+models/models.ini
+models/.cache/
+*:Zone.Identifier
+memory/chroma/
+logs/
+*.log
+secrets/
+cache/

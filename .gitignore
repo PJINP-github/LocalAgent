@@ -1,0 +1,4 @@
+# Upstream trees and weights stay on the machine. This repo is the dashboard.
+llm.asm/
+llm-dashboard-runtime.tar
+*.tar.gz
